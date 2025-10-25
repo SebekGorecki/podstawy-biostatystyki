@@ -1,0 +1,31 @@
+# System / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Environments
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and outputs (keep large/raw data out of VCS)
+data/raw/
+data/processed/
+reports/
+figures/
+
